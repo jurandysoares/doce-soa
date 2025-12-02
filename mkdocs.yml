@@ -1,0 +1,12 @@
+site_name: SOA
+site_author: Jurandy Soares
+
+dev_addr: "192.168.56.86:8000"
+
+theme:
+  name: readthedocs
+  features:
+    - content.action.edit
+    - content.action.view
+
+repo_url: "https://github.com/jurandysoares/doce-soa"
